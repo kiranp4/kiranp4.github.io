@@ -42,3 +42,24 @@ Impartial combinatorial games like Nim can be modeled as strictly descending dir
 
 ![Observed Losing Probability vs 1/n](assets/q0n.png)
 *Simulated probability of a losing state ($q_0^n$) across 20,000 trials compared against the theoretical $1/n$ asymptotic curve.*
+
+---
+
+## Applied Econometrics: Causal Inference & Binary Choice Modeling
+**Coursework Synthesis (ECON 141: Quantitative Econometrics)** · UC Berkeley · *Spring 2026*  
+**Tools:** Python, `statsmodels`, Pandas, NumPy, Matplotlib
+
+### Overview
+Standard Ordinary Least Squares (OLS) often fails to isolate causal effects in observational economic data due to omitted variable bias, simultaneity, or nonlinear discrete outcomes. Using empirical datasets across labor, health, industrial organization, and public policy, I implemented and compared four core econometric identification strategies in Python with heteroskedasticity-robust (`HC1`) standard errors.
+
+### Empirical Case Studies & Findings
+* **Instrumental Variables & Labor Supply (1980 U.S. Census, $N = 65,535$):** Estimated the causal impact of having a third child (`morekids`) on maternal annual weeks worked (`weeksm1`). Because fertility decisions are endogenous to labor preferences, I instrumented fertility using sibling sex composition (`samesex`), showing that having an additional child reduces labor supply by **6.15 weeks/year** ($p = 0.022$), compared to the naive OLS estimate of **-5.64 weeks/year**[cite: 8].
+* **Regression Discontinuity in Higher Education (Chilean PSU Exam, $N = 65,535$):** Evaluated the effect of government college loan eligibility—triggered strictly at a **475-point** entrance exam cutoff—on college enrollment (`entercollege`). Collapsing scores into integer bins and fitting local linear regressions within a $\pm 10$-point bandwidth ($465 \le \text{PSU} \le 485$) revealed a sharp **+17.6 percentage point** jump in college enrollment at the threshold ($p < 0.001$), while baseline covariates (`hsgpa`, `hidad`, `himom`) remained smooth across the cutoff.
+* **Difference-in-Differences on Public Health Policy (U.S. vs. Canada, 1964–1990):** Assessed the 1971 U.S. broadcast cigarette advertising ban using Canada as a control group. Controlling for real cigarette prices (`PRICE`, $R^2 = 0.854$), the post-ban treatment interaction (`treatpost`) was associated with a statistically significant reduction of **259.2 grams** in annual per-capita tobacco consumption ($p = 0.002$)[cite: 9].
+* **Binary Choice Modeling (LPM vs. Logit vs. Probit, $N = 601$):** Compared Linear Probability, Logit, and Probit specifications on survey data (`affair`), evaluating marginal effects at sample means (predicted baseline probability of **25.0%** in LPM vs. **22.2%** in Logit and **22.8%** in Probit) and classification accuracy (**76.5%** for Logit/Probit)[cite: 9].
+
+![Regression Discontinuity at PSU Cutoff](assets/rd_entercollege.png)
+*Mean college enrollment rate by integer PSU exam score, illustrating the +17.6 percentage point jump at the 475-point loan eligibility threshold.*
+
+![Covariate Smoothness Check](assets/rd_covariates.png)
+*Baseline covariate check showing smooth maternal education rates across the 475-point cutoff, supporting local randomization.*
