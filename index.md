@@ -1,13 +1,10 @@
 ---
 layout: default
-title: Kiran Parthasarathy
 ---
-
-# Kiran Parthasarathy
 
 **B.A. in Mathematics & Data Science** | University of California, Berkeley (Expected May 2027)
 
-I am an undergraduate researcher and mathematician interested in computational genomics, combinatorial game theory, and algorithmic data analysis. Currently, I work in the [Rokhsar Lab](https://rokhsar.berkeley.edu/) at the UC Berkeley Center for Computational Biology, analyzing genome sequences to study early animal evolution.
+I am an undergraduate data scientist and mathematician interested in algorithmic data analysis, computational genomics, and combinatorial game theory. Currently, I work in the [Rokhsar Lab](https://rokhsar.berkeley.edu/) at the UC Berkeley Center for Computational Biology, analyzing genome sequences to study early animal evolution. I also work for the [Berkeley Math Circle](https://mathcircle.berkeley.edu/), teaching extracurricular math classes for advanced elementary school students.
 
 [Projects](projects.md) · [Math & Outreach](math.md) · [Resume (PDF)](resume.pdf) · [GitHub](https://github.com/kiranp4) · [Email](mailto:kiranp@berkeley.edu)
 
