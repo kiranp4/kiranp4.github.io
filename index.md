@@ -6,7 +6,7 @@ layout: default
 
 I am an undergraduate data scientist and mathematician interested in algorithmic data analysis, computational genomics, and combinatorial game theory. Currently, I work in the [Rokhsar Lab](https://rokhsar.berkeley.edu/) at the UC Berkeley Center for Computational Biology, analyzing genome sequences to study early animal evolution. I also work for the [Berkeley Math Circle](https://mathcircle.berkeley.edu/), teaching extracurricular math classes for advanced elementary school students.
 
-[Projects](projects.md) · [Math & Outreach](math.md) · [Resume (PDF)](resume.pdf) · [GitHub](https://github.com/kiranp4) · [Email](mailto:kiranp@berkeley.edu)
+[Projects](projects.md) · [Math & Outreach](math.md) · [Resume (PDF)](Resume.pdf) · [GitHub](https://github.com/kiranp4) · [Email](mailto:kiranp@berkeley.edu)
 
 ---
 
